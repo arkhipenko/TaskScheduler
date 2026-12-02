@@ -41,7 +41,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerBasicTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -124,7 +124,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerThoroughTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -207,7 +207,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerAdvancedTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -290,7 +290,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerBlinkExampleTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -375,7 +375,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerPriorityTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -459,7 +459,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerThreadSafeTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -551,7 +551,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerUafRegressionTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -634,7 +634,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerDefectFixTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -717,7 +717,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerDefectFixOOTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
@@ -800,7 +800,7 @@ jobs:
           cmake_minimum_required(VERSION 3.10)
           project(TaskSchedulerNonArduinoSplitTests VERSION 1.0.0)
 
-          set(CMAKE_CXX_STANDARD 14)
+          set(CMAKE_CXX_STANDARD 17)
           set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
           # Find required packages
