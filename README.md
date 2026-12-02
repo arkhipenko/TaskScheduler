@@ -1,7 +1,7 @@
 # TaskScheduler
 
 ### Cooperative multitasking for Arduino, ESPx, STM32 and other microcontrollers
-#### Version 4.1.1: 2026-10-21
+#### Version 4.1.2: 2026-12-02
 
 [![arduino-library-badge](https://www.ardu-badge.com/badge/TaskScheduler.svg?)](https://www.ardu-badge.com/TaskScheduler)
 [![Unit Tests](https://github.com/arkhipenko/TaskScheduler/actions/workflows/test.yml/badge.svg)](https://github.com/arkhipenko/TaskScheduler/actions/workflows/test.yml)
@@ -74,6 +74,12 @@ lib_deps = arkhipenko/TaskScheduler
 ```
 
 **Manual:** Download or clone this repository into your Arduino `libraries/` folder.
+
+---
+
+### What's new in 4.1.2
+
+One library fix: on ESP32, `_TASK_NON_ARDUINO` with `_TASK_ISR_SUPPORT` did not compile (`IRAM_ATTR` was undefined), unless `_TASK_SLEEP_ON_IDLE_RUN` was also set. `IRAM_ATTR` is defined in `esp_attr.h`, which `Arduino.h` includes. The library now includes `esp_attr.h` itself. Arduino builds are unchanged.
 
 ---
 

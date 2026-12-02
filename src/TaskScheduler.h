@@ -423,6 +423,16 @@ v4.1.1:
           timer API) as well as core 2.x.
         - tests: startup catch-up regression tests, and a non-Arduino split
           build test.
+
+v4.1.2:
+    2026-12-02:
+        - bug fix: _TASK_NON_ARDUINO with _TASK_ISR_SUPPORT on ESP32 did not
+          compile (IRAM_ATTR undefined) unless _TASK_SLEEP_ON_IDLE_RUN was also
+          set. IRAM_ATTR is defined in esp_attr.h, which Arduino.h includes.
+          The library now includes esp_attr.h itself.
+        - examples: example 29 has a second build environment (esp32dev_isr)
+          with _TASK_ISR_SUPPORT and without _TASK_SLEEP_ON_IDLE_RUN. CI
+          builds it.
 */
 
 #include "TaskSchedulerDeclarations.h"

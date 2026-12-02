@@ -273,6 +273,9 @@ jobs:
             environment: "esp32dev"
           - example: "Scheduler_example29_NonArduino" 
             environment: "esp32dev"
+          # Non-Arduino build with _TASK_ISR_SUPPORT and without _TASK_SLEEP_ON_IDLE_RUN
+          - example: "Scheduler_example29_NonArduino"
+            environment: "esp32dev_isr"
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

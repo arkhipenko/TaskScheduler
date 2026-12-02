@@ -2,7 +2,7 @@
  * @file TaskSchedulerDeclarations.h
  * @brief Cooperative multitasking library for Arduino microcontrollers
  * @author Anatoli Arkhipenko
- * @version 4.1.1
+ * @version 4.1.2
  * @date 2015-2026
  * @copyright Copyright (c) 2015-2026 Anatoli Arkhipenko
  *
@@ -287,6 +287,9 @@ class Scheduler;
 #define __TASK_IRAM ICACHE_RAM_ATTR
 #endif 
 #if  defined (ARDUINO_ARCH_ESP32)
+// IRAM_ATTR is defined in esp_attr.h. Arduino.h includes it, but a
+// _TASK_NON_ARDUINO build does not include Arduino.h.
+#include <esp_attr.h>
 #define __TASK_IRAM IRAM_ATTR
 #endif
 #endif
