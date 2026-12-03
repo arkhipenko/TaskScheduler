@@ -264,13 +264,28 @@ jobs:
     strategy:
       matrix:
         example:
+          - "Tutorial00_QuickStart"
+          - "Tutorial01_TwoLeds_Delay"
+          - "Tutorial01_TwoLeds_Tasks"
           - "Tutorial02_Button_Delay"
           - "Tutorial02_Button_Millis"
           - "Tutorial02_Button_Tasks"
+          - "Tutorial03_Beep_Millis"
+          - "Tutorial03_Beep_Tasks"
+          - "Tutorial04_TrafficLight_Delay"
+          - "Tutorial04_TrafficLight_Tasks"
           - "Tutorial05_Sensor_Blocking"
           - "Tutorial05_Sensor_Tasks"
+          - "Tutorial06_Samples_Loop"
+          - "Tutorial06_Samples_Tasks"
+          - "Tutorial07_Sensors_Polling"
+          - "Tutorial07_Sensors_Tasks"
           - "Tutorial08_Interrupt_InHandler"
           - "Tutorial08_Interrupt_Tasks"
+          - "Tutorial09_SlowTask"
+          - "Tutorial10_Battery_Millis"
+          - "Tutorial10_Battery_Tasks"
+          - "Tutorial12_Irrigation"
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -295,6 +310,7 @@ jobs:
         example:
           - "Tutorial11_Shared_FreeRTOS"
           - "Tutorial11_Shared_Tasks"
+          - "Tutorial12_Irrigation"
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
