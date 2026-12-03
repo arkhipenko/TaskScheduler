@@ -259,6 +259,59 @@ jobs:
       - name: Compile ${{ matrix.example }}
         run: arduino-cli compile --fqbn ${{ matrix.fqbn }} ./examples/${{ matrix.example }} --warnings more
 
+  # Sketches of the wiki tutorials (examples/Tutorials), Arduino Uno
+  Tutorials_AVR:
+    strategy:
+      matrix:
+        example:
+          - "Tutorial02_Button_Delay"
+          - "Tutorial02_Button_Millis"
+          - "Tutorial02_Button_Tasks"
+          - "Tutorial05_Sensor_Blocking"
+          - "Tutorial05_Sensor_Tasks"
+          - "Tutorial08_Interrupt_InHandler"
+          - "Tutorial08_Interrupt_Tasks"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@main
+      - name: Setup Arduino CLI
+        uses: arduino/setup-arduino-cli@v1.1.1
+      - name: Install platform
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr
+      - name: Install repo as library
+        run: |
+          mkdir -p "$HOME/Arduino/libraries"
+          ln -s "$PWD" "$HOME/Arduino/libraries/."
+      - name: Compile ${{ matrix.example }}
+        run: arduino-cli compile --fqbn arduino:avr:uno ./examples/Tutorials/${{ matrix.example }} --warnings more
+
+  # Sketches of the wiki tutorials (examples/Tutorials), ESP32
+  Tutorials_ESP32:
+    strategy:
+      matrix:
+        example:
+          - "Tutorial11_Shared_FreeRTOS"
+          - "Tutorial11_Shared_Tasks"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@main
+      - name: Setup Arduino CLI
+        uses: arduino/setup-arduino-cli@v1.1.1
+      - name: Install platform
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32
+      - name: Install repo as library
+        run: |
+          mkdir -p "$HOME/Arduino/libraries"
+          ln -s "$PWD" "$HOME/Arduino/libraries/."
+      - name: Compile ${{ matrix.example }}
+        run: arduino-cli compile --fqbn esp32:esp32:esp32 ./examples/Tutorials/${{ matrix.example }} --warnings more
+
   PIO:
     strategy:
       matrix:
